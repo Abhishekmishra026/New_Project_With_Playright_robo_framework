@@ -1,0 +1,6 @@
+robotframework
+robotframework-seleniumlibrary
+allure-python-commons
+allure-robotframework
+selenium
+python-dotenv

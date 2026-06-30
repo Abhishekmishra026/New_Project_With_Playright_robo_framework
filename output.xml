@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.11.6 on win32)" generated="2026-06-16T18:45:14.143263" rpa="false" schemaversion="5">
+<suite id="s1" name="Search Add Cart" source="D:\Python_Project\New_Project_With_Playright_robo_framework\robot\tests\search_add_cart.robot">
+<kw name="Global Suite Setup" owner="suite_setup" type="SETUP">
+<kw name="Delete Old Reports And Screenshots" owner="browser">
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-16T18:45:14.750363" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-16T18:45:14.749314" elapsed="0.001049"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-16T18:45:14.751879" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-16T18:45:14.750363" elapsed="0.001516"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-16T18:45:14.751879" level="INFO" html="true">Directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;' does not exist.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-16T18:45:14.751879" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-16T18:45:14.753191" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-16T18:45:14.751879" elapsed="0.001312"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-16T18:45:14.753191" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;'.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-16T18:45:14.753191" elapsed="0.001425"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-16T18:45:14.754616" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-16T18:45:14.754616" elapsed="0.001074"/>
+</kw>
+<status status="PASS" start="2026-06-16T18:45:14.748087" elapsed="0.007603"/>
+</kw>
+<kw name="Open Browser To Home Page" owner="browser">
+<kw name="Delete Old Reports And Screenshots" owner="browser">
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-16T18:45:14.757765" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-16T18:45:14.756739" elapsed="0.001026"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-16T18:45:14.757765" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-16T18:45:14.757765" elapsed="0.001048"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-16T18:45:14.758813" level="INFO" html="true">Directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;' does not exist.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-16T18:45:14.758813" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-16T18:45:14.759869" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-16T18:45:14.758813" elapsed="0.001056"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-16T18:45:14.760939" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;'.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-16T18:45:14.759869" elapsed="0.001070"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-16T18:45:14.760939" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-16T18:45:14.760939" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-06-16T18:45:14.755690" elapsed="0.006514"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-16T18:45:14.762204" level="INFO">Opening browser 'chrome' to base url 'https://www.amazon.in/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-16T18:45:14.762204" elapsed="2.349484"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-16T18:45:17.112821" elapsed="0.102364"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>0 seconds</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-06-16T18:45:17.215185" elapsed="0.002109"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>20 seconds</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-16T18:45:17.217294" elapsed="0.002040"/>
+</kw>
+<status status="PASS" start="2026-06-16T18:45:14.755690" elapsed="2.463644"/>
+</kw>
+<status status="PASS" start="2026-06-16T18:45:14.746638" elapsed="2.472696"/>
+</kw>
+<test id="s1-t1" name="Search and add products to cart" line="8">
+<kw name="Search For Product" owner="search">
+<msg time="2026-06-16T18:45:17.221532" level="FAIL">Variable '${SEARCH_TERM}' not found.</msg>
+<arg>${SEARCH_TERM}</arg>
+<status status="FAIL" start="2026-06-16T18:45:17.220334" elapsed="0.001198">Variable '${SEARCH_TERM}' not found.</status>
+</kw>
+<kw name="Add Product To Cart" owner="cart">
+<arg>${PRODUCT_NAME}</arg>
+<status status="NOT RUN" start="2026-06-16T18:45:17.222665" elapsed="0.000000"/>
+</kw>
+<kw name="Go To Cart" owner="cart">
+<status status="NOT RUN" start="2026-06-16T18:45:17.222665" elapsed="0.000000"/>
+</kw>
+<kw name="Verify Product Is In Cart" owner="cart">
+<arg>${PRODUCT_NAME}</arg>
+<status status="NOT RUN" start="2026-06-16T18:45:17.223722" elapsed="0.000000"/>
+</kw>
+<tag>regression</tag>
+<status status="FAIL" start="2026-06-16T18:45:17.219334" elapsed="0.004388">Variable '${SEARCH_TERM}' not found.</status>
+</test>
+<kw name="Global Suite Teardown" owner="suite_setup" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-16T18:45:17.226895" elapsed="2.201243"/>
+</kw>
+<status status="PASS" start="2026-06-16T18:45:17.225774" elapsed="2.203375"/>
+</kw>
+<doc>Search and add products to cart</doc>
+<status status="FAIL" start="2026-06-16T18:45:14.145269" elapsed="5.283880"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">regression</stat>
+</tag>
+<suite>
+<stat name="Search Add Cart" id="s1" pass="0" fail="1" skip="0">Search Add Cart</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-06-16T18:45:14.224617" level="ERROR">Error in file 'D:\Python_Project\New_Project_With_Playright_robo_framework\robot\resources\common.robot' on line 12: Processing variable file 'D:\Python_Project\New_Project_With_Playright_robo_framework\robot\resources/data/test_data.robot' failed: Importing variable file 'D:\Python_Project\New_Project_With_Playright_robo_framework\robot\resources/data/test_data.robot' failed: Not a valid file or directory to import.</msg>
+</errors>
+</robot>

@@ -1,0 +1,1049 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.11.6 on win32)" generated="2026-06-15T21:37:47.965691" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="D:\Python_Project\New_Project_With_Playright_robo_framework\robot\tests">
+<suite id="s1-s1" name="Add To Cart" source="D:\Python_Project\New_Project_With_Playright_robo_framework\robot\tests\add_to_cart.robot">
+<kw name="Global Suite Setup" owner="suite_setup" type="SETUP">
+<kw name="Delete Old Reports And Screenshots" owner="browser">
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:37:48.644063" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:37:48.643063" elapsed="0.001000"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:37:48.646059" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:37:48.644063" elapsed="0.001996"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:37:48.647086" level="INFO" html="true">Directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;' does not exist.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:37:48.646059" elapsed="0.002047"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:37:48.648106" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:37:48.648106" elapsed="0.001140"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:37:48.650254" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;'.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:37:48.649246" elapsed="0.001008"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:37:48.651253" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:37:48.650254" elapsed="0.000999"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:37:48.642055" elapsed="0.009198"/>
+</kw>
+<kw name="Open Browser To Home Page" owner="browser">
+<kw name="Delete Old Reports And Screenshots" owner="browser">
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:37:48.654689" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:37:48.653640" elapsed="0.001049"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:37:48.656724" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:37:48.654689" elapsed="0.002035"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:37:48.657995" level="INFO" html="true">Directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;' does not exist.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:37:48.656724" elapsed="0.001271"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:37:48.660396" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:37:48.658997" elapsed="0.001399"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:37:48.661397" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;'.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:37:48.660396" elapsed="0.001998"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:37:48.663590" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:37:48.662394" elapsed="0.001196"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:37:48.652593" elapsed="0.010997"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-15T21:37:48.664816" level="INFO">Opening browser 'chrome' to base url 'https://www.amazon.in/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-15T21:37:48.663590" elapsed="5.399736"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-15T21:37:54.064328" elapsed="0.159771"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>0 seconds</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-06-15T21:37:54.226107" elapsed="0.004998"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>20 seconds</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-15T21:37:54.232106" elapsed="0.003000"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:37:48.652593" elapsed="5.582513"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:37:48.640810" elapsed="5.594296"/>
+</kw>
+<test id="s1-s1-t1" name="Add iPhone 15 128GB Black to cart" line="8">
+<kw name="Search For Product" owner="search">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=twotabsearchtextbox</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-15T21:37:54.238109" elapsed="0.251610"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>id=twotabsearchtextbox</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-06-15T21:37:54.490717" elapsed="0.143566"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-15T21:37:54.635283" level="INFO">Typing text 'iPhone 15 128GB' into text field 'id=twotabsearchtextbox'.</msg>
+<arg>id=twotabsearchtextbox</arg>
+<arg>${product}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-15T21:37:54.635283" elapsed="0.649169"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=nav-search-submit-button</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-15T21:37:55.285596" elapsed="0.059333"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-06-15T21:37:55.346302" level="INFO">Clicking button 'id=nav-search-submit-button'.</msg>
+<arg>id=nav-search-submit-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-15T21:37:55.344929" elapsed="2.684360"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>xpath=//span[contains(text(), '${product}')]</arg>
+<arg>30 seconds</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-15T21:37:58.030750" elapsed="0.020255"/>
+</kw>
+<arg>iPhone 15 128GB</arg>
+<status status="PASS" start="2026-06-15T21:37:54.237107" elapsed="3.813898"/>
+</kw>
+<kw name="Add Product To Cart" owner="cart">
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<msg time="2026-06-15T21:38:28.403746" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-06-15T21:38:28.403746" level="FAIL">Element 'xpath=//span[contains(text(), 'Apple iPhone 15 (128 GB) - Black')]' did not appear in 30 seconds.</msg>
+<arg>xpath=//span[contains(text(), '${product_name}')]</arg>
+<arg>30 seconds</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="FAIL" start="2026-06-15T21:37:58.052391" elapsed="30.355615">Element 'xpath=//span[contains(text(), 'Apple iPhone 15 (128 GB) - Black')]' did not appear in 30 seconds.</status>
+</kw>
+<kw name="Get WebElement" owner="SeleniumLibrary">
+<var>${add_button}</var>
+<arg>xpath=//span[contains(text(), '${product_name}')]/ancestor::div[contains(@class, 's-result-item') and not(contains(@class, 'AdHolder'))]//input[@name='submit.add-to-cart']</arg>
+<doc>Returns the first WebElement matching the given ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-15T21:38:28.408006" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${add_button}</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-06-15T21:38:28.408006" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${add_button}</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="NOT RUN" start="2026-06-15T21:38:28.408006" elapsed="0.001032"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${add_button}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-15T21:38:28.409038" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=nav-cart</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-06-15T21:38:28.409038" elapsed="0.000000"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>id=nav-cart</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-15T21:38:28.409038" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${product_name}</arg>
+<arg>30 seconds</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="NOT RUN" start="2026-06-15T21:38:28.409038" elapsed="0.000000"/>
+</kw>
+<arg>Apple iPhone 15 (128 GB) - Black</arg>
+<status status="FAIL" start="2026-06-15T21:37:58.052391" elapsed="30.357704">Element 'xpath=//span[contains(text(), 'Apple iPhone 15 (128 GB) - Black')]' did not appear in 30 seconds.</status>
+</kw>
+<kw name="Go To Cart" owner="cart">
+<status status="NOT RUN" start="2026-06-15T21:38:28.411115" elapsed="0.000000"/>
+</kw>
+<kw name="Verify Product Is In Cart" owner="cart">
+<arg>Apple iPhone 15 (128 GB) - Black</arg>
+<status status="NOT RUN" start="2026-06-15T21:38:28.411115" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-06-15T21:37:54.235106" elapsed="34.177192">Element 'xpath=//span[contains(text(), 'Apple iPhone 15 (128 GB) - Black')]' did not appear in 30 seconds.</status>
+</test>
+<kw name="Global Suite Teardown" owner="suite_setup" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-15T21:38:28.414468" elapsed="2.291039"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:38:28.413423" elapsed="2.292084"/>
+</kw>
+<doc>Add iPhone 15 128GB Black to cart</doc>
+<status status="FAIL" start="2026-06-15T21:37:48.023073" elapsed="42.682434"/>
+</suite>
+<suite id="s1-s2" name="E2E Purchase" source="D:\Python_Project\New_Project_With_Playright_robo_framework\robot\tests\e2e_purchase.robot">
+<kw name="Global Suite Setup" owner="suite_setup" type="SETUP">
+<kw name="Delete Old Reports And Screenshots" owner="browser">
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:38:30.720135" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:38:30.718829" elapsed="0.001306"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:38:30.721620" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:38:30.721620" elapsed="0.000000"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:38:30.723006" level="INFO" html="true">Directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;' does not exist.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:38:30.723006" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:38:30.724011" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:38:30.723006" elapsed="0.001005"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:38:30.725501" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;'.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:38:30.724011" elapsed="0.001490"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:38:30.725501" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:38:30.725501" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:38:30.718829" elapsed="0.008063"/>
+</kw>
+<kw name="Open Browser To Home Page" owner="browser">
+<kw name="Delete Old Reports And Screenshots" owner="browser">
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:38:30.727927" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:38:30.726892" elapsed="0.001035"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:38:30.729099" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:38:30.729099" elapsed="0.000000"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:38:30.730319" level="INFO" html="true">Directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;' does not exist.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:38:30.730319" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:38:30.731337" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:38:30.730319" elapsed="0.001018"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:38:30.731337" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;'.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:38:30.731337" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:38:30.732806" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:38:30.732806" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:38:30.726892" elapsed="0.005914"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-15T21:38:30.732806" level="INFO">Opening browser 'chrome' to base url 'https://www.amazon.in/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-15T21:38:30.732806" elapsed="3.563297"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-15T21:38:34.296103" elapsed="0.094538"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>0 seconds</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-06-15T21:38:34.390641" elapsed="0.002074"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>20 seconds</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-15T21:38:34.392715" elapsed="0.002436"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:38:30.726892" elapsed="3.669258"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:38:30.717536" elapsed="3.678614"/>
+</kw>
+<test id="s1-s2-t1" name="Add iPhone 15 128GB Black to cart" line="8">
+<kw name="Search For Product" owner="search">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=twotabsearchtextbox</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-15T21:38:34.398903" elapsed="2.412024"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>id=twotabsearchtextbox</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-06-15T21:38:36.810927" elapsed="0.111980"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-15T21:38:36.924105" level="INFO">Typing text 'iPhone 15 128GB' into text field 'id=twotabsearchtextbox'.</msg>
+<arg>id=twotabsearchtextbox</arg>
+<arg>${product}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-15T21:38:36.922907" elapsed="0.304857"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=nav-search-submit-button</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-15T21:38:37.228781" elapsed="0.036725"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-06-15T21:38:37.266544" level="INFO">Clicking button 'id=nav-search-submit-button'.</msg>
+<arg>id=nav-search-submit-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-15T21:38:37.266544" elapsed="2.393442"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>xpath=//span[contains(text(), '${product}')]</arg>
+<arg>30 seconds</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-15T21:38:39.661443" elapsed="0.064147"/>
+</kw>
+<arg>iPhone 15 128GB</arg>
+<status status="PASS" start="2026-06-15T21:38:34.397641" elapsed="5.329006"/>
+</kw>
+<kw name="Add Product To Cart" owner="cart">
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<msg time="2026-06-15T21:39:09.980546" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-06-15T21:39:09.981541" level="FAIL">Element 'xpath=//span[contains(text(), 'Apple iPhone 15 (128 GB) - Black')]' did not appear in 30 seconds.</msg>
+<arg>xpath=//span[contains(text(), '${product_name}')]</arg>
+<arg>30 seconds</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="FAIL" start="2026-06-15T21:38:39.727704" elapsed="30.254836">Element 'xpath=//span[contains(text(), 'Apple iPhone 15 (128 GB) - Black')]' did not appear in 30 seconds.</status>
+</kw>
+<kw name="Get WebElement" owner="SeleniumLibrary">
+<var>${add_button}</var>
+<arg>xpath=//span[contains(text(), '${product_name}')]/ancestor::div[contains(@class, 's-result-item') and not(contains(@class, 'AdHolder'))]//input[@name='submit.add-to-cart']</arg>
+<doc>Returns the first WebElement matching the given ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-15T21:39:09.982540" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${add_button}</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-06-15T21:39:09.982540" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${add_button}</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="NOT RUN" start="2026-06-15T21:39:09.983540" elapsed="0.000000"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${add_button}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-15T21:39:09.983540" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=nav-cart</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-06-15T21:39:09.983540" elapsed="0.000000"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>id=nav-cart</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-15T21:39:09.983540" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${product_name}</arg>
+<arg>30 seconds</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="NOT RUN" start="2026-06-15T21:39:09.983540" elapsed="0.000000"/>
+</kw>
+<arg>Apple iPhone 15 (128 GB) - Black</arg>
+<status status="FAIL" start="2026-06-15T21:38:39.726647" elapsed="30.257891">Element 'xpath=//span[contains(text(), 'Apple iPhone 15 (128 GB) - Black')]' did not appear in 30 seconds.</status>
+</kw>
+<kw name="Go To Cart" owner="cart">
+<status status="NOT RUN" start="2026-06-15T21:39:09.984538" elapsed="0.000000"/>
+</kw>
+<kw name="Verify Product Is In Cart" owner="cart">
+<arg>Apple iPhone 15 (128 GB) - Black</arg>
+<status status="NOT RUN" start="2026-06-15T21:39:09.985790" elapsed="0.000000"/>
+</kw>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-15T21:38:34.396150" elapsed="35.589640">Element 'xpath=//span[contains(text(), 'Apple iPhone 15 (128 GB) - Black')]' did not appear in 30 seconds.</status>
+</test>
+<test id="s1-s2-t2" name="Search and add products to cart" line="15">
+<kw name="Search For Product" owner="search">
+<msg time="2026-06-15T21:39:09.988452" level="FAIL">Variable '${SEARCH_TERM}' not found.</msg>
+<arg>${SEARCH_TERM}</arg>
+<status status="FAIL" start="2026-06-15T21:39:09.988452" elapsed="0.001004">Variable '${SEARCH_TERM}' not found.</status>
+</kw>
+<kw name="Add Product To Cart" owner="cart">
+<arg>${PRODUCT_NAME}</arg>
+<status status="NOT RUN" start="2026-06-15T21:39:09.989456" elapsed="0.000000"/>
+</kw>
+<kw name="Go To Cart" owner="cart">
+<status status="NOT RUN" start="2026-06-15T21:39:09.989456" elapsed="0.000000"/>
+</kw>
+<kw name="Verify Product Is In Cart" owner="cart">
+<arg>${PRODUCT_NAME}</arg>
+<status status="NOT RUN" start="2026-06-15T21:39:09.990676" elapsed="0.000000"/>
+</kw>
+<tag>regression</tag>
+<status status="FAIL" start="2026-06-15T21:39:09.986847" elapsed="0.003829">Variable '${SEARCH_TERM}' not found.</status>
+</test>
+<test id="s1-s2-t3" name="Add product to wishlist" line="22">
+<kw name="Login To Amazon" owner="login">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=nav-link-accountList</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-15T21:39:09.993143" elapsed="0.023847"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-15T21:39:10.018114" level="INFO">Clicking element 'id=nav-link-accountList'.</msg>
+<arg>id=nav-link-accountList</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-15T21:39:10.018114" elapsed="2.538692"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-06-15T21:39:32.855532" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-3.png"&gt;&lt;img src="selenium-screenshot-3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-06-15T21:39:32.855532" level="FAIL">Element 'id=ap_email' not visible after 20 seconds.</msg>
+<arg>id=ap_email</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-06-15T21:39:12.556806" elapsed="20.298726">Element 'id=ap_email' not visible after 20 seconds.</status>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>id=ap_email</arg>
+<arg>${AMAZON_USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-15T21:39:32.857004" elapsed="0.000000"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<arg>id=continue</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-15T21:39:32.857004" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=ap_password</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-06-15T21:39:32.857004" elapsed="0.000000"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<arg>id=ap_password</arg>
+<arg>${AMAZON_PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-15T21:39:32.857004" elapsed="0.000000"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<arg>id=signInSubmit</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-15T21:39:32.857004" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=nav-link-accountList</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-06-15T21:39:32.857004" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-06-15T21:39:09.993143" elapsed="22.864930">Element 'id=ap_email' not visible after 20 seconds.</status>
+</kw>
+<kw name="Search For Product" owner="search">
+<arg>${WISHLIST_SEARCH_TERM}</arg>
+<status status="NOT RUN" start="2026-06-15T21:39:32.858073" elapsed="0.000000"/>
+</kw>
+<kw name="Add Product To Wishlist" owner="wishlist">
+<arg>${WISHLIST_PRODUCT}</arg>
+<status status="NOT RUN" start="2026-06-15T21:39:32.859097" elapsed="0.000000"/>
+</kw>
+<kw name="Go To Wishlist" owner="wishlist">
+<status status="NOT RUN" start="2026-06-15T21:39:32.859097" elapsed="0.001007"/>
+</kw>
+<kw name="Verify Product Is In Wishlist" owner="wishlist">
+<arg>${WISHLIST_PRODUCT}</arg>
+<status status="NOT RUN" start="2026-06-15T21:39:32.860104" elapsed="0.000000"/>
+</kw>
+<tag>wishlist</tag>
+<status status="FAIL" start="2026-06-15T21:39:09.992053" elapsed="22.869059">Element 'id=ap_email' not visible after 20 seconds.</status>
+</test>
+<kw name="Global Suite Teardown" owner="suite_setup" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-15T21:39:32.863255" elapsed="2.345310"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:39:32.862250" elapsed="2.346315"/>
+</kw>
+<doc>E-commerce end-to-end purchase tests using Robot Framework</doc>
+<status status="FAIL" start="2026-06-15T21:38:30.706582" elapsed="64.501983"/>
+</suite>
+<suite id="s1-s3" name="Search Add Cart" source="D:\Python_Project\New_Project_With_Playright_robo_framework\robot\tests\search_add_cart.robot">
+<kw name="Global Suite Setup" owner="suite_setup" type="SETUP">
+<kw name="Delete Old Reports And Screenshots" owner="browser">
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:35.220959" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:39:35.219913" elapsed="0.001046"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:35.223061" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:39:35.222008" elapsed="0.001053"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:35.223061" level="INFO" html="true">Directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;' does not exist.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:39:35.223061" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:35.224113" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:39:35.223061" elapsed="0.001052"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:35.225204" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;'.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:39:35.224113" elapsed="0.001091"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:35.225204" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:39:35.225204" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:39:35.219913" elapsed="0.006346"/>
+</kw>
+<kw name="Open Browser To Home Page" owner="browser">
+<kw name="Delete Old Reports And Screenshots" owner="browser">
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:35.227306" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:39:35.226259" elapsed="0.001047"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:35.228342" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:39:35.227306" elapsed="0.001036"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:35.229375" level="INFO" html="true">Directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;' does not exist.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:39:35.228342" elapsed="0.001033"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:35.229375" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:39:35.229375" elapsed="0.001035"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:35.230410" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;'.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:39:35.230410" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:35.231446" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:39:35.231446" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:39:35.226259" elapsed="0.005187"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-15T21:39:35.232509" level="INFO">Opening browser 'chrome' to base url 'https://www.amazon.in/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-15T21:39:35.232509" elapsed="2.787664"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-15T21:39:38.020173" elapsed="0.034180"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>0 seconds</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-06-15T21:39:38.055515" elapsed="0.002427"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>20 seconds</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-15T21:39:38.057942" elapsed="0.002296"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:39:35.226259" elapsed="2.833979"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:39:35.218864" elapsed="2.841374"/>
+</kw>
+<test id="s1-s3-t1" name="Search and add products to cart" line="8">
+<kw name="Search For Product" owner="search">
+<msg time="2026-06-15T21:39:38.063937" level="FAIL">Variable '${SEARCH_TERM}' not found.</msg>
+<arg>${SEARCH_TERM}</arg>
+<status status="FAIL" start="2026-06-15T21:39:38.062695" elapsed="0.001242">Variable '${SEARCH_TERM}' not found.</status>
+</kw>
+<kw name="Add Product To Cart" owner="cart">
+<arg>${PRODUCT_NAME}</arg>
+<status status="NOT RUN" start="2026-06-15T21:39:38.063937" elapsed="0.000000"/>
+</kw>
+<kw name="Go To Cart" owner="cart">
+<status status="NOT RUN" start="2026-06-15T21:39:38.065012" elapsed="0.000000"/>
+</kw>
+<kw name="Verify Product Is In Cart" owner="cart">
+<arg>${PRODUCT_NAME}</arg>
+<status status="NOT RUN" start="2026-06-15T21:39:38.065012" elapsed="0.000000"/>
+</kw>
+<tag>regression</tag>
+<status status="FAIL" start="2026-06-15T21:39:38.061631" elapsed="0.004636">Variable '${SEARCH_TERM}' not found.</status>
+</test>
+<kw name="Global Suite Teardown" owner="suite_setup" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-15T21:39:38.067319" elapsed="2.152380"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:39:38.067319" elapsed="2.152380"/>
+</kw>
+<doc>Search and add products to cart</doc>
+<status status="FAIL" start="2026-06-15T21:39:35.210810" elapsed="5.008889"/>
+</suite>
+<suite id="s1-s4" name="Wishlist" source="D:\Python_Project\New_Project_With_Playright_robo_framework\robot\tests\wishlist.robot">
+<kw name="Global Suite Setup" owner="suite_setup" type="SETUP">
+<kw name="Delete Old Reports And Screenshots" owner="browser">
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:40.235721" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:39:40.234721" elapsed="0.001000"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:40.236772" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:39:40.235721" elapsed="0.001051"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:40.237816" level="INFO" html="true">Directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;' does not exist.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:39:40.236772" elapsed="0.001044"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:40.237816" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:39:40.237816" elapsed="0.001048"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:40.238864" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;'.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:39:40.238864" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:40.239890" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:39:40.239890" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:39:40.233713" elapsed="0.007196"/>
+</kw>
+<kw name="Open Browser To Home Page" owner="browser">
+<kw name="Delete Old Reports And Screenshots" owner="browser">
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:40.241945" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:39:40.240909" elapsed="0.001036"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:40.243091" level="INFO" html="true">Removed directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:39:40.241945" elapsed="0.001146"/>
+</kw>
+<kw name="Remove Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:40.243091" level="INFO" html="true">Directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;' does not exist.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<arg>recursive=True</arg>
+<doc>Removes the directory pointed to by the given ``path``.</doc>
+<status status="PASS" start="2026-06-15T21:39:40.243091" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:40.244136" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports&lt;/a&gt;'.</msg>
+<arg>${REPORTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:39:40.244136" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:40.245190" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\reports\allure-results&lt;/a&gt;'.</msg>
+<arg>${ALLURE_RESULTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:39:40.245190" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2026-06-15T21:39:40.246216" level="INFO" html="true">Created directory '&lt;a href="file://D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots"&gt;D:\Python_Project\New_Project_With_Playright_robo_framework\screenshots&lt;/a&gt;'.</msg>
+<arg>${SCREENSHOTS_DIR}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2026-06-15T21:39:40.245190" elapsed="0.001026"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:39:40.240909" elapsed="0.005307"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-15T21:39:40.247275" level="INFO">Opening browser 'chrome' to base url 'https://www.amazon.in/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-15T21:39:40.247275" elapsed="2.191212"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-15T21:39:42.439487" elapsed="0.090738"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>0 seconds</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-06-15T21:39:42.530225" elapsed="0.002487"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>20 seconds</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-15T21:39:42.532712" elapsed="0.002050"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:39:40.240909" elapsed="2.293853"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:39:40.232666" elapsed="2.302096"/>
+</kw>
+<test id="s1-s4-t1" name="Add product to wishlist" line="8">
+<kw name="Login To Amazon" owner="login">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=nav-link-accountList</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-15T21:39:42.536774" elapsed="2.779838"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-15T21:39:45.318027" level="INFO">Clicking element 'id=nav-link-accountList'.</msg>
+<arg>id=nav-link-accountList</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-15T21:39:45.318027" elapsed="1.268158"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-06-15T21:39:50.664876" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=149.0.7827.114)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff77734fd95+15395]
+	chromedriver!GetHandleVerifier [0x7ff77734fdf0+153f0]
+	chromedriver!(No symbol) [0x7ff776e878fd]
+	chromedriver!(No symbol) [0x7ff776e5e362]
+	chromedriver!(No symbol) [0x7ff776f11226]
+	chromedriver!(No symbol) [0x7ff776f2e3d2]
+	chromedriver!(No symbol) [0x7ff776ed3a58]
+	chromedriver!(No symbol) [0x7ff776ed4953]
+	chromedriver!GetHandleVerifier [0x7ff777915511+5dab11]
+	chromedriver!GetHandleVerifier [0x7ff77790f8fb+5d4efb]
+	chromedriver!GetHandleVerifier [0x7ff777933205+5f8805]
+	chromedriver!GetHandleVerifier [0x7ff77736cc6e+3226e]
+	chromedriver!GetHandleVerifier [0x7ff77737562c+3ac2c]
+	chromedriver!GetHandleVerifier [0x7ff777359984+1ef84]
+	chromedriver!GetHandleVerifier [0x7ff777359b14+1f114]
+	chromedriver!GetHandleVerifier [0x7ff77733ca77+2077]
+	KERNEL32!BaseThreadInitThunk [0x7ffb1677e957+17]
+	ntdll!RtlUserThreadStart [0x7ffb17947c1c+2c]
+</msg>
+<msg time="2026-06-15T21:39:50.665881" level="FAIL">NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=149.0.7827.114)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff77734fd95+15395]
+	chromedriver!GetHandleVerifier [0x7ff77734fdf0+153f0]
+	chromedriver!(No symbol) [0x7ff776e878fd]
+	chromedriver!(No symbol) [0x7ff776e5e362]
+	chromedriver!(No symbol) [0x7ff776f11226]
+	chromedriver!(No symbol) [0x7ff776f2e3d2]
+	chromedriver!(No symbol) [0x7ff776ed3a58]
+	chromedriver!(No symbol) [0x7ff776ed4953]
+	chromedriver!GetHandleVerifier [0x7ff777915511+5dab11]
+	chromedriver!GetHandleVerifier [0x7ff77790f8fb+5d4efb]
+	chromedriver!GetHandleVerifier [0x7ff777933205+5f8805]
+	chromedriver!GetHandleVerifier [0x7ff77736cc6e+3226e]
+	chromedriver!GetHandleVerifier [0x7ff77737562c+3ac2c]
+	chromedriver!GetHandleVerifier [0x7ff777359984+1ef84]
+	chromedriver!GetHandleVerifier [0x7ff777359b14+1f114]
+	chromedriver!GetHandleVerifier [0x7ff77733ca77+2077]
+	KERNEL32!BaseThreadInitThunk [0x7ffb1677e957+17]
+	ntdll!RtlUserThreadStart [0x7ffb17947c1c+2c]
+</msg>
+<arg>id=ap_email</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-06-15T21:39:46.586185" elapsed="4.142401">NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=149.0.7827.114)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff77734fd95+15395]
+	chromedriver!GetHandleVerifier [0x7ff77734fdf0+153f0]
+	chromedriver!(No symbol) [0x7ff776e878fd]
+	chromedriver!(No symbol) [0x7ff776e5e362]
+	chromedriver!(No symbol) [0x7ff776f11226]
+	chromedriver!(No symbol) [0x7ff776f2e3d2]
+	chromedriver!(No symbol) [0x7ff776ed3a58]
+	chromedriver!(No symbol) [0x7ff776ed4953]
+	chromedriver!GetHandleVerifier [0x7ff777915511+5dab11]
+	chromedriver!GetHandleVerifier [0x7ff77790f8fb+5d4efb]
+	chromedriver!GetHandleVerifier [0x7ff777933205+5f8805]
+	chromedriver!GetHandleVerifier [0x7ff77736cc6e+3226e]
+	chromedriver!GetHandleVerifier [0x7ff77737562c+3ac2c]
+	chromedriver!GetHandleVerifier [0x7ff777359984+1ef84]
+	chromedriver!GetHandleVerifier [0x7ff777359b14+1f114]
+	chromedriver!GetHandleVerifier [0x7ff77733ca77+2077]
+	KERNEL32!BaseThreadInitThunk [0x7ffb1677e957+17]
+	ntdll!RtlUserThreadStart [0x7ffb17947c1c+2c]
+</status>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>id=ap_email</arg>
+<arg>${AMAZON_USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-15T21:39:50.729585" elapsed="0.000000"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<arg>id=continue</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-15T21:39:50.729585" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=ap_password</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-06-15T21:39:50.729585" elapsed="0.000000"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<arg>id=ap_password</arg>
+<arg>${AMAZON_PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-15T21:39:50.729585" elapsed="0.000000"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<arg>id=signInSubmit</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-15T21:39:50.729585" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=nav-link-accountList</arg>
+<arg>20 seconds</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-06-15T21:39:50.730787" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-06-15T21:39:42.535775" elapsed="8.195012">NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=149.0.7827.114)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff77734fd95+15395]
+	chromedriver!GetHandleVerifier [0x7ff77734fdf0+153f0]
+	chromedriver!(No symbol) [0x7ff776e878fd]
+	chromedriver!(No symbol) [0x7ff776e5e362]
+	chromedriver!(No symbol) [0x7ff776f11226]
+	chromedriver!(No symbol) [0x7ff776f2e3d2]
+	chromedriver!(No symbol) [0x7ff776ed3a58]
+	chromedriver!(No symbol) [0x7ff776ed4953]
+	chromedriver!GetHandleVerifier [0x7ff777915511+5dab11]
+	chromedriver!GetHandleVerifier [0x7ff77790f8fb+5d4efb]
+	chromedriver!GetHandleVerifier [0x7ff777933205+5f8805]
+	chromedriver!GetHandleVerifier [0x7ff77736cc6e+3226e]
+	chromedriver!GetHandleVerifier [0x7ff77737562c+3ac2c]
+	chromedriver!GetHandleVerifier [0x7ff777359984+1ef84]
+	chromedriver!GetHandleVerifier [0x7ff777359b14+1f114]
+	chromedriver!GetHandleVerifier [0x7ff77733ca77+2077]
+	KERNEL32!BaseThreadInitThunk [0x7ffb1677e957+17]
+	ntdll!RtlUserThreadStart [0x7ffb17947c1c+2c]
+</status>
+</kw>
+<kw name="Search For Product" owner="search">
+<arg>${WISHLIST_SEARCH_TERM}</arg>
+<status status="NOT RUN" start="2026-06-15T21:39:50.732256" elapsed="0.000000"/>
+</kw>
+<kw name="Add Product To Wishlist" owner="wishlist">
+<arg>${WISHLIST_PRODUCT}</arg>
+<status status="NOT RUN" start="2026-06-15T21:39:50.733546" elapsed="0.000000"/>
+</kw>
+<kw name="Go To Wishlist" owner="wishlist">
+<status status="NOT RUN" start="2026-06-15T21:39:50.733546" elapsed="0.000000"/>
+</kw>
+<kw name="Verify Product Is In Wishlist" owner="wishlist">
+<arg>${WISHLIST_PRODUCT}</arg>
+<status status="NOT RUN" start="2026-06-15T21:39:50.735050" elapsed="0.000000"/>
+</kw>
+<tag>wishlist</tag>
+<status status="FAIL" start="2026-06-15T21:39:42.534762" elapsed="8.200288">NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=149.0.7827.114)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff77734fd95+15395]
+	chromedriver!GetHandleVerifier [0x7ff77734fdf0+153f0]
+	chromedriver!(No symbol) [0x7ff776e878fd]
+	chromedriver!(No symbol) [0x7ff776e5e362]
+	chromedriver!(No symbol) [0x7ff776f11226]
+	chromedriver!(No symbol) [0x7ff776f2e3d2]
+	chromedriver!(No symbol) [0x7ff776ed3a58]
+	chromedriver!(No symbol) [0x7ff776ed4953]
+	chromedriver!GetHandleVerifier [0x7ff777915511+5dab11]
+	chromedriver!GetHandleVerifier [0x7ff77790f8fb+5d4efb]
+	chromedriver!GetHandleVerifier [0x7ff777933205+5f8805]
+	chromedriver!GetHandleVerifier [0x7ff77736cc6e+3226e]
+	chromedriver!GetHandleVerifier [0x7ff77737562c+3ac2c]
+	chromedriver!GetHandleVerifier [0x7ff777359984+1ef84]
+	chromedriver!GetHandleVerifier [0x7ff777359b14+1f114]
+	chromedriver!GetHandleVerifier [0x7ff77733ca77+2077]
+	KERNEL32!BaseThreadInitThunk [0x7ffb1677e957+17]
+	ntdll!RtlUserThreadStart [0x7ffb17947c1c+2c]
+</status>
+</test>
+<kw name="Global Suite Teardown" owner="suite_setup" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-15T21:39:50.738049" elapsed="2.220479"/>
+</kw>
+<status status="PASS" start="2026-06-15T21:39:50.738049" elapsed="2.220479"/>
+</kw>
+<doc>Add product to wishlist and verify it is present</doc>
+<status status="FAIL" start="2026-06-15T21:39:40.221864" elapsed="12.736664"/>
+</suite>
+<status status="FAIL" start="2026-06-15T21:37:47.967992" elapsed="124.992960"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="6" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="2" skip="0">regression</stat>
+<stat pass="0" fail="1" skip="0">smoke</stat>
+<stat pass="0" fail="2" skip="0">wishlist</stat>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="0" fail="6" skip="0">Tests</stat>
+<stat name="Add To Cart" id="s1-s1" pass="0" fail="1" skip="0">Tests.Add To Cart</stat>
+<stat name="E2E Purchase" id="s1-s2" pass="0" fail="3" skip="0">Tests.E2E Purchase</stat>
+<stat name="Search Add Cart" id="s1-s3" pass="0" fail="1" skip="0">Tests.Search Add Cart</stat>
+<stat name="Wishlist" id="s1-s4" pass="0" fail="1" skip="0">Tests.Wishlist</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-06-15T21:37:48.065866" level="ERROR">Error in file 'D:\Python_Project\New_Project_With_Playright_robo_framework\robot\resources\common.robot' on line 10: Processing variable file 'D:\Python_Project\New_Project_With_Playright_robo_framework\robot\resources/data/test_data.robot' failed: Importing variable file 'D:\Python_Project\New_Project_With_Playright_robo_framework\robot\resources/data/test_data.robot' failed: Not a valid file or directory to import.</msg>
+<msg time="2026-06-15T21:38:30.713516" level="ERROR">Error in file 'D:\Python_Project\New_Project_With_Playright_robo_framework\robot\resources\common.robot' on line 10: Processing variable file 'D:\Python_Project\New_Project_With_Playright_robo_framework\robot\resources/data/test_data.robot' failed: Importing variable file 'D:\Python_Project\New_Project_With_Playright_robo_framework\robot\resources/data/test_data.robot' failed: Not a valid file or directory to import.</msg>
+<msg time="2026-06-15T21:39:35.214999" level="ERROR">Error in file 'D:\Python_Project\New_Project_With_Playright_robo_framework\robot\resources\common.robot' on line 10: Processing variable file 'D:\Python_Project\New_Project_With_Playright_robo_framework\robot\resources/data/test_data.robot' failed: Importing variable file 'D:\Python_Project\New_Project_With_Playright_robo_framework\robot\resources/data/test_data.robot' failed: Not a valid file or directory to import.</msg>
+<msg time="2026-06-15T21:39:40.227336" level="ERROR">Error in file 'D:\Python_Project\New_Project_With_Playright_robo_framework\robot\resources\common.robot' on line 10: Processing variable file 'D:\Python_Project\New_Project_With_Playright_robo_framework\robot\resources/data/test_data.robot' failed: Importing variable file 'D:\Python_Project\New_Project_With_Playright_robo_framework\robot\resources/data/test_data.robot' failed: Not a valid file or directory to import.</msg>
+<msg time="2026-06-15T21:39:50.664876" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=149.0.7827.114)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff77734fd95+15395]
+	chromedriver!GetHandleVerifier [0x7ff77734fdf0+153f0]
+	chromedriver!(No symbol) [0x7ff776e878fd]
+	chromedriver!(No symbol) [0x7ff776e5e362]
+	chromedriver!(No symbol) [0x7ff776f11226]
+	chromedriver!(No symbol) [0x7ff776f2e3d2]
+	chromedriver!(No symbol) [0x7ff776ed3a58]
+	chromedriver!(No symbol) [0x7ff776ed4953]
+	chromedriver!GetHandleVerifier [0x7ff777915511+5dab11]
+	chromedriver!GetHandleVerifier [0x7ff77790f8fb+5d4efb]
+	chromedriver!GetHandleVerifier [0x7ff777933205+5f8805]
+	chromedriver!GetHandleVerifier [0x7ff77736cc6e+3226e]
+	chromedriver!GetHandleVerifier [0x7ff77737562c+3ac2c]
+	chromedriver!GetHandleVerifier [0x7ff777359984+1ef84]
+	chromedriver!GetHandleVerifier [0x7ff777359b14+1f114]
+	chromedriver!GetHandleVerifier [0x7ff77733ca77+2077]
+	KERNEL32!BaseThreadInitThunk [0x7ffb1677e957+17]
+	ntdll!RtlUserThreadStart [0x7ffb17947c1c+2c]
+</msg>
+</errors>
+</robot>
